@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T05:34:06.057Z",
- "priceGuideDate": "2026-11-29T02:46:47+0100",
+ "generatedAt": "2026-12-01T05:39:30.548Z",
+ "priceGuideDate": "2026-12-01T02:41:16+0100",
  "currency": "EUR",
  "prices": {
   "me06-003": {
@@ -8,19 +8,19 @@
    "idProduct": 918812
   },
   "me06-104": {
-   "price": 1.8,
+   "price": 1.77,
    "idProduct": 918940
   },
   "me06-011": {
-   "price": 0.51,
+   "price": 0.47,
    "idProduct": 918820
   },
   "me06-118": {
-   "price": 2.74,
+   "price": 2.63,
    "idProduct": 918957
   },
   "me06-135": {
-   "price": 17.45,
+   "price": 18.33,
    "idProduct": 918979
   },
   "me06-012": {
@@ -28,31 +28,31 @@
    "idProduct": 918821
   },
   "me06-105": {
-   "price": 6.8,
+   "price": 7.16,
    "idProduct": 918941
   },
   "me06-018": {
-   "price": 0.03,
+   "price": 0.04,
    "idProduct": 918832
   },
   "me06-106": {
-   "price": 9.29,
+   "price": 9.12,
    "idProduct": 918943
   },
   "me06-021": {
-   "price": 0.05,
+   "price": 0.04,
    "idProduct": 918836
   },
   "me06-107": {
-   "price": 3.12,
+   "price": 3,
    "idProduct": 918944
   },
   "me06-023": {
-   "price": 0.38,
+   "price": 0.37,
    "idProduct": 918838
   },
   "me06-119": {
-   "price": 1.62,
+   "price": 1.65,
    "idProduct": 918958
   },
   "me06-029": {
@@ -60,27 +60,27 @@
    "idProduct": 918845
   },
   "me06-120": {
-   "price": 1.6,
+   "price": 1.61,
    "idProduct": 918959
   },
   "me06-031": {
-   "price": 0.03,
+   "price": 0.02,
    "idProduct": 918847
   },
   "me06-108": {
-   "price": 3.06,
+   "price": 2.95,
    "idProduct": 918945
   },
   "me06-033": {
-   "price": 0.47,
+   "price": 0.45,
    "idProduct": 918849
   },
   "me06-121": {
-   "price": 3.21,
+   "price": 3.23,
    "idProduct": 918960
   },
   "me06-136": {
-   "price": 81.52,
+   "price": 79.76,
    "idProduct": 918980
   },
   "me06-036": {
@@ -88,19 +88,19 @@
    "idProduct": 918853
   },
   "me06-109": {
-   "price": 2.02,
+   "price": 2.11,
    "idProduct": 918947
   },
   "me06-047": {
-   "price": 0.53,
+   "price": 0.49,
    "idProduct": 918868
   },
   "me06-122": {
-   "price": 3.01,
+   "price": 2.97,
    "idProduct": 918961
   },
   "me06-137": {
-   "price": 20.25,
+   "price": 20.85,
    "idProduct": 918981
   },
   "me06-048": {
@@ -108,7 +108,7 @@
    "idProduct": 918869
   },
   "me06-110": {
-   "price": 2.57,
+   "price": 2.55,
    "idProduct": 918948
   },
   "me06-053": {
@@ -116,7 +116,7 @@
    "idProduct": 918876
   },
   "me06-111": {
-   "price": 17.55,
+   "price": 17.6,
    "idProduct": 918949
   },
   "me06-066": {
@@ -124,7 +124,7 @@
    "idProduct": 918891
   },
   "me06-112": {
-   "price": 6.05,
+   "price": 6.04,
    "idProduct": 918950
   },
   "me06-068": {
@@ -132,15 +132,15 @@
    "idProduct": 918893
   },
   "me06-113": {
-   "price": 3.16,
+   "price": 3.08,
    "idProduct": 918952
   },
   "me06-069": {
-   "price": 0.48,
+   "price": 0.44,
    "idProduct": 918895
   },
   "me06-123": {
-   "price": 2.65,
+   "price": 2.73,
    "idProduct": 918962
   },
   "me06-078": {
@@ -148,23 +148,23 @@
    "idProduct": 918906
   },
   "me06-114": {
-   "price": 20.37,
+   "price": 20.1,
    "idProduct": 918953
   },
   "me06-080": {
-   "price": 0.05,
+   "price": 0.04,
    "idProduct": 918908
   },
   "me06-115": {
-   "price": 5.38,
+   "price": 5.4,
    "idProduct": 918954
   },
   "me06-082": {
-   "price": 0.06,
+   "price": 0.05,
    "idProduct": 918910
   },
   "me06-116": {
-   "price": 4.75,
+   "price": 4.83,
    "idProduct": 918955
   },
   "me06-083": {
@@ -172,39 +172,39 @@
    "idProduct": 918911
   },
   "me06-117": {
-   "price": 12.04,
+   "price": 11.78,
    "idProduct": 918956
   },
   "me06-084": {
-   "price": 2.94,
+   "price": 2.86,
    "idProduct": 918912
   },
   "me06-138": {
-   "price": 258.42,
+   "price": 253.8,
    "idProduct": 918982
   },
   "me06-141": {
-   "price": 181.9,
+   "price": 179.54,
    "idProduct": 918985
   },
   "me06-088": {
-   "price": 2.88,
+   "price": 2.75,
    "idProduct": 918916
   },
   "me06-124": {
-   "price": 6.99,
+   "price": 7.36,
    "idProduct": 918963
   },
   "me06-089": {
-   "price": 0.05,
+   "price": 0.06,
    "idProduct": 918917
   },
   "me06-125": {
-   "price": 2.48,
+   "price": 2.59,
    "idProduct": 918964
   },
   "me06-139": {
-   "price": 12.59,
+   "price": 12.7,
    "idProduct": 918983
   },
   "me06-091": {
@@ -212,7 +212,7 @@
    "idProduct": 918919
   },
   "me06-127": {
-   "price": 1.18,
+   "price": 1.22,
    "idProduct": 918966
   },
   "me06-092": {
@@ -220,11 +220,11 @@
    "idProduct": 918920
   },
   "me06-128": {
-   "price": 1.87,
+   "price": 1.89,
    "idProduct": 918967
   },
   "me06-096": {
-   "price": 0.11,
+   "price": 0.1,
    "idProduct": 918926
   },
   "me06-097": {
@@ -236,19 +236,19 @@
    "idProduct": 918934
   },
   "me06-130": {
-   "price": 1.94,
+   "price": 1.82,
    "idProduct": 918969
   },
   "me06-103": {
-   "price": 0.05,
+   "price": 0.04,
    "idProduct": 918935
   },
   "me06-131": {
-   "price": 3.57,
+   "price": 3.78,
    "idProduct": 918970
   },
   "me06-140": {
-   "price": 19.72,
+   "price": 19.54,
    "idProduct": 918984
   }
  }
