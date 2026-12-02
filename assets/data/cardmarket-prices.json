@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T05:39:30.548Z",
- "priceGuideDate": "2026-12-01T02:41:16+0100",
+ "generatedAt": "2026-12-02T05:39:03.322Z",
+ "priceGuideDate": "2026-12-02T02:40:58+0100",
  "currency": "EUR",
  "prices": {
   "me06-003": {
@@ -76,11 +76,11 @@
    "idProduct": 918849
   },
   "me06-121": {
-   "price": 3.23,
+   "price": 3.32,
    "idProduct": 918960
   },
   "me06-136": {
-   "price": 79.76,
+   "price": 79.75,
    "idProduct": 918980
   },
   "me06-036": {
@@ -144,11 +144,11 @@
    "idProduct": 918962
   },
   "me06-078": {
-   "price": 0.04,
+   "price": 0.05,
    "idProduct": 918906
   },
   "me06-114": {
-   "price": 20.1,
+   "price": 20.06,
    "idProduct": 918953
   },
   "me06-080": {
@@ -172,7 +172,7 @@
    "idProduct": 918911
   },
   "me06-117": {
-   "price": 11.78,
+   "price": 11.8,
    "idProduct": 918956
   },
   "me06-084": {
